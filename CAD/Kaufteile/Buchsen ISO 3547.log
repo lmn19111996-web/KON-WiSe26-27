@@ -1,0 +1,66 @@
+INFO: Header : Author::TraceParts
+INFO: Header : Authorization:: 
+INFO: Header : Description::STEP AP242
+INFO: Header : File Name::egb2010-e40.stp
+INFO: Header : Implementation Level::1
+INFO: Header : Organization::TraceParts S.A.S.
+INFO: Header : Originating System:: 
+INFO: Header : Preprocessor Version::Spatial InterOp 3D
+INFO: Header : Schema::AP242_MANAGED_MODEL_BASED_3D_ENGINEERING_MIM_LF  {1 0 10303 442 1 1 4}
+INFO: Header : Time Stamp::2026-07-27T15:31:20
+INFO: Begin CAD File Read 'D:/KON/CAD/Kaufteile/egb2010-e40.stp'
+
+INFO:       Summary of STEP Entities
+INFO: 
+INFO: Entity Type                                                   Count
+INFO: -----------                                                   ------
+INFO: advanced_brep_shape_representation .......................:   7
+INFO: advanced_face ............................................:   122
+INFO: application_context ......................................:   1
+INFO: application_protocol_definition ..........................:   1
+INFO: axis2_placement_3d .......................................:   145
+INFO: cartesian_point ..........................................:   661
+INFO: circle ...................................................:   16
+INFO: closed_shell .............................................:   7
+INFO: colour_rgb ...............................................:   122
+INFO: conical_surface ..........................................:   8
+INFO: conversion_based_unit_and_length_unit ....................:   1
+INFO: cylindrical_surface ......................................:   4
+INFO: dimensional_exponents ....................................:   2
+INFO: direction ................................................:   594
+INFO: edge_curve ...............................................:   320
+INFO: edge_loop ................................................:   126
+INFO: face_bound ...............................................:   4
+INFO: face_outer_bound .........................................:   122
+INFO: fill_area_style ..........................................:   122
+INFO: fill_area_style_colour ...................................:   122
+INFO: geometric_representation_context_and_global_uncertainty_a :   1
+INFO: length_measure_with_unit .................................:   1
+INFO: length_unit_and_si_unit ..................................:   1
+INFO: line .....................................................:   304
+INFO: manifold_solid_brep ......................................:   7
+INFO: mechanical_design_geometric_presentation_representation ..:   1
+INFO: oriented_edge ............................................:   640
+INFO: plane ....................................................:   110
+INFO: plane_angle_unit_and_si_unit .............................:   1
+INFO: presentation_style_assignment ............................:   122
+INFO: product ..................................................:   1
+INFO: product_category .........................................:   1
+INFO: product_category_relationship ............................:   1
+INFO: product_context ..........................................:   1
+INFO: product_definition .......................................:   1
+INFO: product_definition_context ...............................:   1
+INFO: product_definition_formation_with_specified_source .......:   1
+INFO: product_definition_shape .................................:   1
+INFO: product_related_product_category .........................:   1
+INFO: shape_definition_representation ..........................:   7
+INFO: si_unit_and_solid_angle_unit .............................:   1
+INFO: styled_item ..............................................:   122
+INFO: surface_side_style .......................................:   122
+INFO: surface_style_fill_area ..................................:   122
+INFO: surface_style_usage ......................................:   122
+INFO: uncertainty_measure_with_unit ............................:   1
+INFO: vector ...................................................:   304
+INFO: vertex_point .............................................:   212
+INFO:                                                              -------
+INFO: Total                                                         4717

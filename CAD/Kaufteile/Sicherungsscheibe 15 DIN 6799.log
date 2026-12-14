@@ -1,0 +1,55 @@
+INFO: Header : Author::TraceParts
+INFO: Header : Authorization:: 
+INFO: Header : Description::STEP AP242
+INFO: Header : File Name::sicherungsscheibe_din6799_15.stp
+INFO: Header : Implementation Level::1
+INFO: Header : Organization::TraceParts S.A.
+INFO: Header : Originating System:: 
+INFO: Header : Preprocessor Version::Spatial InterOp 3D
+INFO: Header : Schema::AP242_MANAGED_MODEL_BASED_3D_ENGINEERING_MIM_LF  {1 0 10303 442 1 1 4}
+INFO: Header : Time Stamp::2020-08-20T12:58:38
+INFO: Begin CAD File Read 'C:/Users/minhn/Downloads/Compressed/196323228-659-sicherungsscheibe_din6799_15/sicherungsscheibe_din6799_15.stp'
+
+INFO:       Summary of STEP Entities
+INFO: 
+INFO: Entity Type                                                   Count
+INFO: -----------                                                   ------
+INFO: advanced_brep_shape_representation .......................:   1
+INFO: advanced_face ............................................:   31
+INFO: application_context ......................................:   1
+INFO: application_protocol_definition ..........................:   1
+INFO: axis2_placement_3d .......................................:   78
+INFO: cartesian_point ..........................................:   177
+INFO: circle ...................................................:   46
+INFO: closed_shell .............................................:   1
+INFO: conversion_based_unit_and_length_unit ....................:   1
+INFO: cylindrical_surface ......................................:   23
+INFO: dimensional_exponents ....................................:   2
+INFO: direction ................................................:   197
+INFO: edge_curve ...............................................:   87
+INFO: edge_loop ................................................:   31
+INFO: face_outer_bound .........................................:   31
+INFO: geometric_representation_context_and_global_uncertainty_a :   1
+INFO: length_measure_with_unit .................................:   1
+INFO: length_unit_and_si_unit ..................................:   1
+INFO: line .....................................................:   41
+INFO: manifold_solid_brep ......................................:   1
+INFO: oriented_edge ............................................:   174
+INFO: plane ....................................................:   8
+INFO: plane_angle_unit_and_si_unit .............................:   1
+INFO: product ..................................................:   1
+INFO: product_category .........................................:   1
+INFO: product_category_relationship ............................:   1
+INFO: product_context ..........................................:   1
+INFO: product_definition .......................................:   1
+INFO: product_definition_context ...............................:   1
+INFO: product_definition_formation_with_specified_source .......:   1
+INFO: product_definition_shape .................................:   1
+INFO: product_related_product_category .........................:   1
+INFO: shape_definition_representation ..........................:   1
+INFO: si_unit_and_solid_angle_unit .............................:   1
+INFO: uncertainty_measure_with_unit ............................:   1
+INFO: vector ...................................................:   41
+INFO: vertex_point .............................................:   58
+INFO:                                                              -------
+INFO: Total                                                         1047
